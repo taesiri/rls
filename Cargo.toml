@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/rls-core"]
+members = ["crates/rls", "crates/rls-core"]
 resolver = "2"
 
 [workspace.package]
